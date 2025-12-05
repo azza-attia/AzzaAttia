@@ -23,7 +23,7 @@ Je travaille principalement avec **Angular**, **Spring Boot**, **Java** et **SQL
 
 ---
 
-## 📌 Projets en cours & récents
+## 📌 Projets récents & en cours
 
 ### Vermeg — Gestion des pièces justificatives  
 - Frontend : Angular 20  
@@ -33,7 +33,20 @@ Je travaille principalement avec **Angular**, **Spring Boot**, **Java** et **SQL
 ### Hannibal Lease — Gestion de stock (toners & tambours)  
 - Gestion des demandes employés, validation admin, notification, décrémentation automatique du stock.
 
-> Si tu veux voir le code d’un projet en particulier, je peux ajouter les liens vers les dépôts et expliquer l’architecture.
+### Salle de sport — Application de coaching et gestion d’adhérents  
+- Gestion des cours, abonnements, sessions de coaching et notifications  
+- Gestion des utilisateurs : coachs et adhérents  
+- Fonctionnalités d’administration et suivi des activités
+
+### Site e-commerce — Fournitures  
+- Catalogue produits, panier et paiement en ligne  
+- Gestion backend : produits, commandes, clients  
+- Intégration API et sécurisation des routes
+
+### GlowUp — Projet créatif / personnel  
+- Plateforme web pour le partage de créations et contenus inspirants  
+- Frontend interactif et responsive  
+- Backend avec gestion des utilisateurs et contenus
 
 ---
 
@@ -45,5 +58,12 @@ Je travaille principalement avec **Angular**, **Spring Boot**, **Java** et **SQL
 
 ---
 
-## 📁 Structure type d’un projet
+## 📫 Contact
+- **Email :** attiaazza086@gmail.com  
+
+---
+
+## ✔️ Méthode de travail
+Je privilégie : clarté, tests, documentation, modularité et maintenabilité.  
+Je livre du code lisible, testé et documenté.
 
